@@ -11,8 +11,7 @@ Dig through the mud to get to the gold.
 
 ### UX and Architecture 
 #### Google Calendar API
-We grab _tasks_ items from Google Calendar and just add insult to injury with a new interface
- * (https://stackoverflow.com/questions/49414279/using-dart-and-flutter-with-google-calendar-api-to-get-a-list-of-events-on-the-a)
+We grab _reminders_ items from Google Calendar and just add insult to injury with a new interface
  * https://pub.dev/packages/googleapis
  * https://developers.google.com/calendar/v3/reference
 
