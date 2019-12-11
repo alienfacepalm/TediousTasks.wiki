@@ -11,12 +11,12 @@ Dig through the mud to get to the gold.
 
 ### UX and Architecture 
 #### Google Calendar API
-We grab _reminders_ items from Google Calendar and just add insult to injury with a new interface
+We grab _tasks_ items from Google Calendar and just add insult to injury with a new interface
  * (https://stackoverflow.com/questions/49414279/using-dart-and-flutter-with-google-calendar-api-to-get-a-list-of-events-on-the-a)
- * https://developers.google.com/calendar/overview
  * https://pub.dev/packages/googleapis
+ * https://developers.google.com/calendar/v3/reference
 
-Everyone uses Google calendar and their reminders feature is great but what it _doesn't_ do is a good enough job actually reminding you and it doesn't give you shit for not doing it
+Everyone uses Google calendar and their tasks feature is great but what it _doesn't_ do is a good enough job actually reminding you and it doesn't give you shit for not doing it
 
 :hankey: it doesn't keep track of how many days you've been ignoring the thing
 
