@@ -20,7 +20,7 @@ Everyone uses Google calendar and their reminders feature is great but what it _
 
 :hankey: it doesn't keep track of how many days you've been ignoring the thing
 
-:hankey: it doesn't threaten to fuck your mom
+:hankey: it doesn't threaten to f*** your mom
 
 :hankey: it doesn't give you a back-handed compliment for completing something
 
